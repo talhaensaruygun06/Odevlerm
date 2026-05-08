@@ -1,0 +1,25 @@
+def round_up(sayi):
+    yuvarlanmis = round(sayi)
+
+    if yuvarlanmis < sayi:
+        return yuvarlanmis + 1
+    else:
+        return yuvarlanmis
+
+
+def round_down(sayi):
+    yuvarlanmis = round(sayi)
+
+    if yuvarlanmis > sayi:
+        return yuvarlanmis - 1
+    else:
+        return yuvarlanmis
+
+
+print(round_up(4.2))
+print(round_up(4.8))
+print(round_up(4.0))
+
+print(round_down(4.2))
+print(round_down(4.8))
+print(round_down(4.0))
